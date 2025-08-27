@@ -1,8 +1,6 @@
 package Aula03.Exercicio2;
 
-import java.util.Arrays;
-import java.util.Random;
-import java.util.Scanner;
+
 
 public class Matriz {
     private int[][] matriz;
@@ -54,20 +52,17 @@ public class Matriz {
 
 
     public void menorValor() {
-        int menorValor = matriz[0][0] ;
+        int menor = matriz[0][0] ;
         for(int i = 0; i < matriz.length; i++){
             for(int j = 0; j < matriz[i].length; j++){
-                if( matriz[i][j] < menorValor ){
-                    menorValor = matriz[i][j];
-
+                if( matriz[i][j] < menor ){
+                    menor = matriz[i][j];
 
                 }
             }
-            System.out.println(" \n Menor valor: " + menorValor);
+
         }
-
-
-
+        System.out.println(" \n Menor valor: " + menor);
     }
     public void maiorValor() {
         int maiorValor = matriz[0][0];

@@ -10,7 +10,7 @@ public class Main {
                 {14, 99, 26, 41}
         };
         Matriz matriz = new Matriz(valores);
-        matriz.listarMatriz();
+//        matriz.listarMatriz();
         matriz.menorValor();
         matriz.maiorValor();
         matriz.mediaMatriz();
